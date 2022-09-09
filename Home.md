@@ -201,7 +201,7 @@ Now, we are going to fill the variable `name`'s value into a user command name, 
 
 ![2022-09-09 17_45_39-Window](https://user-images.githubusercontent.com/92172698/189400484-87cff796-9772-4196-a3bc-b70b91cc86cc.png)
 
-## Make the user command respond:
+## Make the message command respond:
 It's the same thing as the Slash command!
 
 # Project Issues:
