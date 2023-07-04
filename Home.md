@@ -1,3 +1,5 @@
+# THIS IS THE OLD GUIDE, NOT THE UPDATED ONE
+
 # Welcome to the DiscordJS-V14-Bot-Template wiki!
 Welcome to the wiki! Here, I'm going to show you how to create slash, user, message commands, slash command options, and more!
 
